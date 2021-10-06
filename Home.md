@@ -2,8 +2,7 @@ Dropbox folder: https://www.dropbox.com/sh/tp8obhxow94vxoi/AABcCZtbCjbxYo7fZsxEN
 
 Some random notes to clean up later... 
 
-- [Prospectus sent to partners](https://docs.google.com/document/d/10nE_1EuQYStM2H9HBFTKQQbfBtWARUaOXJqEkNLuJ3M/edit)
-- [Lindsey's memo](https://docs.google.com/document/d/18XCitkDBlGi5_z7ZSzEudlLmQKGdRx1uih13Vq36S3w/edit) that contains a lot of good ideas
+
 
 IRB 
 - Initial draft of application is in Dropbox 
