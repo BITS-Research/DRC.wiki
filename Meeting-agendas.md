@@ -1,0 +1,25 @@
+**11.16.2021**
+
+- Finalizing Qs for Will -- see draft [here](https://docs.google.com/document/d/1_PkvKhAl4w0C6CtGaAngLoswQu49Y_XQfv3vuAfYAZI/edit) ...
+
+- ... & more DRC : budget extension, [possible OLS contacts](https://www.seattle.gov/Documents/Departments/FinanceDepartment/21proposedbudget/OLS.pdf), data-sharing in the arbitration process / with the city
+
+- v quick check-in re [independent study](https://docs.google.com/document/d/1hmIXIvNYXJauAwCujaBeRyqYZIhUFkdWKu8soQJ3j_c/edit)
+
+
+**11.09.2021**
+
+- DRC -- protocol [draft](https://docs.google.com/document/d/1jCOcSwUp_OwEiczBUz7KyeOukZDv83QTBIqc0obXSeA/edit)
+
+- [Muckrock](https://www.muckrock.com/) & public records requests
+
+quick updates: independent study; capstone
+
+**01.01.2021**
+
+Plan A: DRC IRB
+
+Plan B: 
+- publication venue 
+
+- [StreetLight Data](https://www.streetlightdata.com/) // [Argyle](https://argyle.com/about)
