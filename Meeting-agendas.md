@@ -1,3 +1,10 @@
+**11.23.2021**
+
+- [Finalize Qs](https://docs.google.com/document/d/16czWTYcdTXd4BwUN70-ydDoCqkKTz9pgHtqLcvCGc8s/edit) for Will 
+
+- Gigplat codebook 
+
+
 **11.16.2021**
 
 - Finalizing Qs for Will -- see draft [here](https://docs.google.com/document/d/1_PkvKhAl4w0C6CtGaAngLoswQu49Y_XQfv3vuAfYAZI/edit) ...
