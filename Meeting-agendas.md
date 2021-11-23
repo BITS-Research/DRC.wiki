@@ -1,8 +1,18 @@
 **11.23.2021**
 
-- [Finalize Qs](https://docs.google.com/document/d/16czWTYcdTXd4BwUN70-ydDoCqkKTz9pgHtqLcvCGc8s/edit) for Will --> [& driver questionnaire?]
+- [Finalize Qs](https://docs.google.com/document/d/16czWTYcdTXd4BwUN70-ydDoCqkKTz9pgHtqLcvCGc8s/edit) for Will --> 
+
+    > What questions are best to ask right out the gate vs tabling for later? (and/or revisiting throughout the assessment) 
+
+    > As part of next steps: 1. prepare a questionnaire for drivers, to share with the Drivers Union for input-- and 2. sketch out a study timeline based on their updates (when interviews, when does analysis begin…)
+
 
 - Gigplat [codebook](https://docs.google.com/document/d/1I8uSzV4uk90PNctpqRAEe6eGahrvAiDpovZGA8Mb1QM/edit) --> analysis next steps 
+
+- [DRC/Streetlight ...](https://docs.google.com/document/d/1lGbzm_gz1TFfJrWAhuk0bqfRhx7i6kenltmFIM8G4uk/edit)
+    > reaching out to Transportation Data Collective
+    
+    > branching into DSSG
 
 
 **11.16.2021**
