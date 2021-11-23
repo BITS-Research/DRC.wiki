@@ -1,8 +1,8 @@
 **11.23.2021**
 
-- [Finalize Qs](https://docs.google.com/document/d/16czWTYcdTXd4BwUN70-ydDoCqkKTz9pgHtqLcvCGc8s/edit) for Will 
+- [Finalize Qs](https://docs.google.com/document/d/16czWTYcdTXd4BwUN70-ydDoCqkKTz9pgHtqLcvCGc8s/edit) for Will --> [& driver questionnaire?]
 
-- Gigplat codebook 
+- Gigplat [codebook](https://docs.google.com/document/d/1I8uSzV4uk90PNctpqRAEe6eGahrvAiDpovZGA8Mb1QM/edit) --> analysis next steps 
 
 
 **11.16.2021**
