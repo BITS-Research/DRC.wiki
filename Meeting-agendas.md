@@ -1,3 +1,11 @@
+**11.30.2021**
+
+- Gigplat coding time
+
+    * Analysis//paper-writing timeline -- 
+
+- DRC timeline/milestones [?] see last section of [protocol](https://docs.google.com/document/d/1jCOcSwUp_OwEiczBUz7KyeOukZDv83QTBIqc0obXSeA/edit)
+
 **11.23.2021**
 
 - [Finalize Qs](https://docs.google.com/document/d/16czWTYcdTXd4BwUN70-ydDoCqkKTz9pgHtqLcvCGc8s/edit) for Will --> 
