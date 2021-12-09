@@ -1,8 +1,8 @@
-**11.30.2021**
+**11.30.2021** --> **12.09.2021**
 
 - Gigplat coding time
 
-    * Analysis//paper-writing timeline -- 
+    * Analysis//[paper-writing](https://docs.google.com/spreadsheets/d/17K6guOOpC76ywf5rMEwFhoG8BIuayGd1mAlWESyWoBw/edit#gid=0) timeline -- 
 
 - DRC timeline/milestones [?] see last section of [protocol](https://docs.google.com/document/d/1jCOcSwUp_OwEiczBUz7KyeOukZDv83QTBIqc0obXSeA/edit)
 
