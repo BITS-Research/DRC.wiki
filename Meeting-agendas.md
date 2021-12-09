@@ -1,6 +1,6 @@
 **11.30.2021** --> **12.09.2021**
 
-- Gigplat coding time
+- Gigplat coding check-in
 
     * Analysis//[paper-writing](https://docs.google.com/spreadsheets/d/17K6guOOpC76ywf5rMEwFhoG8BIuayGd1mAlWESyWoBw/edit#gid=0) timeline -- 
 
