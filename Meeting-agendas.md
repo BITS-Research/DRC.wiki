@@ -4,9 +4,9 @@
 
 - Gigplat analysis [findings re: RQ1, next steps for remainder of interviews + RQ2]
 
-- UW Transit Coop
+- UW Transit Collaborative
 
-- DigCorps
+- DigCorps Q
 
 
 **11.30.2021** --> **12.09.2021**
