@@ -1,8 +1,8 @@
 **01.10.2022**
 
-- Meeting w Will update
+- Meeting w Will [update](https://docs.google.com/document/d/1VY-CaZIZKFnQCwoNxLj_p5do3B3zE5GtL4cTqskMZ3M/edit)
 
-- Gigplat analysis [findings re: RQ1, next steps for remainder of interviews + RQ2]
+- Gigplat analysis [findings re: RQ1, next steps for remainder of interviews + RQ2] 
 
 - UW Transit Collaborative
 
