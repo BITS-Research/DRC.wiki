@@ -1,3 +1,14 @@
+**01.10.2022**
+
+- Meeting w Will update
+
+- Gigplat analysis [findings re: RQ1, next steps for remainder of interviews + RQ2]
+
+- UW Transit Coop
+
+- DigCorps
+
+
 **11.30.2021** --> **12.09.2021**
 
 - Gigplat coding check-in
