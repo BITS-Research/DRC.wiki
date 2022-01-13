@@ -1,3 +1,7 @@
+**01.19.2022**
+
+- [JMC Special Issue](https://socialmediacollective.org/2022/01/13/call-for-papers-jcmc-special-issue-on-technology-and-the-future-of-work/)
+
 **01.10.2022**
 
 - Meeting w Will [update](https://docs.google.com/document/d/1VY-CaZIZKFnQCwoNxLj_p5do3B3zE5GtL4cTqskMZ3M/edit)
