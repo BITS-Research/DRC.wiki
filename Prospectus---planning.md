@@ -4,4 +4,4 @@
 - [prospectus draft 08.18](https://docs.google.com/document/d/1BYkp1vYl_NjNGKFvl_w1wLjq8wFcN54F1hdE22_0bkM/edit) 
 
 
-- 11.09.2021 [meeting notes / questions for Will ](https://docs.google.com/document/d/1_PkvKhAl4w0C6CtGaAngLoswQu49Y_XQfv3vuAfYAZI/edit)
+- Nic + Lindsey- 11.09.2021 [meeting notes / questions for Will ](https://docs.google.com/document/d/1_PkvKhAl4w0C6CtGaAngLoswQu49Y_XQfv3vuAfYAZI/edit)
