@@ -1,6 +1,6 @@
 **01.19.2022 & 01.21.2022**
 
-- Analysis check-in -> potential paper contribution
+- Gigplat analysis check-in -> potential paper contribution
 
 - [UW occupational health study](https://onlinelibrary.wiley.com/doi/full/10.1002/ajim.23295) - [Marissa Baker](https://deohs.washington.edu/faculty/marissa-baker)
 
