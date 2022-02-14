@@ -1,3 +1,17 @@
+**02.14.2022**
+
+- GigPlat abstract > new skeleton 
+
+- DRC > PIT clinic
+
+- OLS - 1) GigPlat recruitment / PayUp 2) DRC
+
+- iConference Q
+
+- .
+
+- [Journal submission review ?] 
+
 **01.31.2022**
 
 - Gigplat writing / analysis
