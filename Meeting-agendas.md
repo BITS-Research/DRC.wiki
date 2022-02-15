@@ -1,16 +1,19 @@
 **02.14.2022**
 
-- GigPlat abstract > new skeleton 
+- Meeting with Marissa
 
 - DRC > PIT clinic
 
-- OLS - 1) GigPlat recruitment / PayUp 2) DRC
+- OLS - 1) GigPlat recruitment / PayUp 2) DRC ....WorkingWA[?]
+    - Wed plan: Flyer/recruitment post, intake survey
+
+- [GigPlat abstract](https://docs.google.com/document/d/11uPNZvNgWwEoo2RjDsIRT5OArk6iY56I-fQPHzv60t0/edit) > [new skeleton](https://docs.google.com/document/d/1z-e6dvZFMgGrUddyTlarbMyoyb5gNPnzDCkp6m5hPxs/edit)
+
+- . 
 
 - iConference Q
 
-- .
-
-- [Journal submission review ?] 
+🤭 - JCMC (Mar 1), peer review
 
 **01.31.2022**
 
