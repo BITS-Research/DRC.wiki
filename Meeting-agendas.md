@@ -2,7 +2,7 @@
 
 - Meeting with Marissa
 
-- DRC > PIT clinic
+- DRC -> PIT clinic
 
 - OLS - 1) GigPlat recruitment / PayUp 2) DRC ....WorkingWA[?]
     - Wed plan: Flyer/recruitment post, intake survey
