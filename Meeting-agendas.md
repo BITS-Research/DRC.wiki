@@ -1,3 +1,14 @@
+**02.22.2022**
+
+- JCMC [abstract](https://docs.google.com/document/d/1t7mpVP-_Vcw6xHXwgMnSVYjR94eKluX2Tqb6Pk8_S3o/edit)
+
+- GP recruitment update
+
+- merging NVivo files
+
+- DRC/GP independent study
+
+
 **02.14.2022**
 
 - Meeting with Marissa
