@@ -1,3 +1,10 @@
+**03.02.2022**
+
+- scheduling DRC meeting
+
+- precarity paper 
+
+
 **02.22.2022**
 
 - JCMC [abstract](https://docs.google.com/document/d/1t7mpVP-_Vcw6xHXwgMnSVYjR94eKluX2Tqb6Pk8_S3o/edit)
