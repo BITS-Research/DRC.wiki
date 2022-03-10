@@ -1,3 +1,14 @@
+**03.10.2022**
+
+- DRC meeting - time + prelim [notes](https://docs.google.com/document/d/1vbR506hfHuaPCK7ZUdoYjqsjqEE7kOWHkXmxnBnHftk/edit)
+
+- GP 
+    - recruitment (Monday)
+    - transcripts 
+    - questionnaires [?]
+
+- job Q
+
 **03.02.2022**
 
 - scheduling DRC meeting
