@@ -8,6 +8,7 @@
     * data release schedule - [transcript cleaning](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=0); BITS lab site; documentation
 
 * Standing meeting time [w/Lindsey; w/Sebastian]
+* Some brief thoughts for meeting https://docs.google.com/document/d/1qwbOG-W9nyQ6mItnJQMuZ1Y85D01tjKu6DlrxMovrHM/edit 
 
 * For next meeting
     * DRC questionnaire
