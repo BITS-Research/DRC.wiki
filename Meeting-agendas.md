@@ -1,3 +1,19 @@
+**03.29.2022**
+
+* GIGPLAT
+    * interview schedule - see [Dropbox](https://www.dropbox.com/home/GigPlatRevisit/Recruitment/2022)
+    * interview questionnaires - [revisit](https://docs.google.com/document/d/1Fa3C5Xi7t9RhqIVq3QbArqaPiIllbwbPbiflQCrXYKg/edit#heading=h.bce5etukwus5) + [new cohort](https://docs.google.com/document/d/1udm148YgkqiMGW5RUGDoeCp1qyM2VNtqYOkqNYneH7E/edit#)
+        * Qs: "continuity", specificity, recalling incidents/prompting, "expendability" Qs
+    * [paper schedule](https://docs.google.com/spreadsheets/d/17K6guOOpC76ywf5rMEwFhoG8BIuayGd1mAlWESyWoBw/edit#gid=0)
+    * data release schedule - [transcript cleaning](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=0); BITS lab site; documentation
+
+* Standing meeting time [w/Lindsey; w/Sebastian]
+
+* For next meeting
+    * DRC questionnaire
+    * ..
+
+
 **03.10.2022**
 
 - DRC meeting - time + prelim [notes](https://docs.google.com/document/d/1vbR506hfHuaPCK7ZUdoYjqsjqEE7kOWHkXmxnBnHftk/edit)
