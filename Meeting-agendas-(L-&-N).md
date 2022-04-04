@@ -1,3 +1,18 @@
+**04.04.2022**
+
+* GIGPLAT
+    * Interview update
+    * [New cohort](https://docs.google.com/document/d/1udm148YgkqiMGW5RUGDoeCp1qyM2VNtqYOkqNYneH7E/edit#) questionnaire - scoping / length for shorter interviews with a 🤞 larger number of participants 
+    * Data publishing 
+
+* DRC
+    * [Questionnaire](https://docs.google.com/document/d/1Rim14EfBUStG-Pi-NwZtJq8VUvyHgJyfk8WLZr64fHc/edit) 
+    * Scheduling meeting (logistics Q)
+
+* ASIST skeleton
+
+* 💸 Summer 💸 
+
 **03.29.2022**
 
 * GIGPLAT
