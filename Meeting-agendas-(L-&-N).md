@@ -1,3 +1,19 @@
+**04.11.2022**
+
+* GIGPLAT
+    * interview update
+    * OLS contacts
+    * data publishing 
+    * ASIST
+    * [if time] > participant eligibility Q see [intake](https://www.dropbox.com/home/GigPlatRevisit/Recruitment/2022?preview=Phase4intake.csv)
+
+* DRC
+    * scheduling week of 25th
+    * vince + joshua
+
+* [if time]: data curation Q
+    * 
+
 **04.04.2022**
 
 * GIGPLAT
