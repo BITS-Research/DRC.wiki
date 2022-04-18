@@ -1,3 +1,14 @@
+**04.18.2022**
+
+* GIGPLAT
+    * [ASIST](https://docs.google.com/document/d/1lHFGCN7OqrIyaMgbuX_KGgMAq335GM6NZ-GATQhrbPQ/edit) > 
+    * [Wave 3 paper](https://docs.google.com/spreadsheets/d/17K6guOOpC76ywf5rMEwFhoG8BIuayGd1mAlWESyWoBw/edit#gid=0) 
+    * OLS contacts
+
+* DRC - Lindsey's to do before next group mtg
+
+* [if time]: data curation Q
+
 **04.11.2022**
 
 * GIGPLAT
