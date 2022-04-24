@@ -1,3 +1,10 @@
+
+
+* DRC meeting [prep/goals](https://docs.google.com/document/d/1-bQ48hvKGs_6n2KLI_0kLYPHSAioref17LITYZ27v8o/edit)
+
+* Transcript trimming Qs: format, feedback, organization
+
+
 **04.18.2022**
 
 * GIGPLAT
