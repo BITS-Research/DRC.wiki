@@ -1,9 +1,12 @@
-
+**04.25.2022**
 
 * DRC meeting [prep/goals](https://docs.google.com/document/d/1-bQ48hvKGs_6n2KLI_0kLYPHSAioref17LITYZ27v8o/edit)
 
+* GP [Wave 3 paper](https://docs.google.com/spreadsheets/d/17K6guOOpC76ywf5rMEwFhoG8BIuayGd1mAlWESyWoBw/edit#gid=0) 
+
 * Transcript trimming Qs: format, feedback, organization
 
+* Wave 4 recruitment
 
 **04.18.2022**
 
