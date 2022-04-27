@@ -1,3 +1,9 @@
+**05.02.2022**
+
+* [DRC survey](https://docs.google.com/document/d/18Ks_JIPmTtWu0BZvti_Oo-U4fBr1_x_H/edit#)
+
+*  
+
 **04.25.2022**
 
 * DRC meeting [prep/goals](https://docs.google.com/document/d/1-bQ48hvKGs_6n2KLI_0kLYPHSAioref17LITYZ27v8o/edit)
