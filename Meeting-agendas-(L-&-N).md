@@ -1,6 +1,6 @@
 **05.02.2022**
 
-* [DRC survey](https://docs.google.com/document/d/18Ks_JIPmTtWu0BZvti_Oo-U4fBr1_x_H/edit#)
+* DRC [survey](https://docs.google.com/document/d/18Ks_JIPmTtWu0BZvti_Oo-U4fBr1_x_H/edit#) + [focus group](https://docs.google.com/document/d/1RZEV36tBcPgegyW0dmCsdQGSAxK6kMmL/edit) drafts
 
 *  
 
