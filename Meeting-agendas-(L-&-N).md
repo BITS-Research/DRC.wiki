@@ -2,7 +2,9 @@
 
 * DRC [survey](https://docs.google.com/document/d/18Ks_JIPmTtWu0BZvti_Oo-U4fBr1_x_H/edit#) + [focus group](https://docs.google.com/document/d/1RZEV36tBcPgegyW0dmCsdQGSAxK6kMmL/edit) drafts
 
-*  
+* Reddit recruitment update: ~37 responses from a Doordash forum - [Dropbox file](https://www.dropbox.com/home/GigPlatRevisit/Recruitment/Wave4-2022?preview=Wave4-NewCohortIntake--05.01.csv) and [Google form](https://docs.google.com/forms/d/1ldw4wGmfmy2R52Kfp6M134pXnBxbgJ46gkZYdX3Rmtk/edit)
+    * Updated consent form in repo, $20 gift cards, 
+    * --> Facebook recruitment
 
 **04.25.2022**
 
