@@ -1,6 +1,14 @@
+**05.05.2022**
+* GP Wave 4 [questionnaire](https://docs.google.com/document/d/1z0mJa2ulyxfadBiG_-yaqKoKzxxqgeLOt1Cot5ci9T4/edit#)
+    * [Thoughts around RQs](https://docs.google.com/document/d/1xvx_mTS7_-dtfbumqXBmowZcKdFi96Vj1pfFyucshr4/edit#) 
+
+* Scheduling with Calendly - 
+
+* GP [paper](https://docs.google.com/document/d/11uPNZvNgWwEoo2RjDsIRT5OArk6iY56I-fQPHzv60t0/edit)
+
 **05.02.2022**
 
-* GP [Wave 3 paper](https://docs.google.com/spreadsheets/d/17K6guOOpC76ywf5rMEwFhoG8BIuayGd1mAlWESyWoBw/edit#gid=0) 
+* GP [Wave 3 paper](https://docs.google.com/document/d/11uPNZvNgWwEoo2RjDsIRT5OArk6iY56I-fQPHzv60t0/edit) 
 
 * DRC [survey](https://docs.google.com/document/d/18Ks_JIPmTtWu0BZvti_Oo-U4fBr1_x_H/edit#) + [focus group](https://docs.google.com/document/d/1RZEV36tBcPgegyW0dmCsdQGSAxK6kMmL/edit) drafts
 
