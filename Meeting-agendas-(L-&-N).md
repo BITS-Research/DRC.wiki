@@ -1,3 +1,13 @@
+**05.09.2022**
+
+* Meeting with Vince + Will on Wed. 
+    * DRC [survey](https://docs.google.com/document/d/18Ks_JIPmTtWu0BZvti_Oo-U4fBr1_x_H/edit#) + [focus group](https://docs.google.com/document/d/1RZEV36tBcPgegyW0dmCsdQGSAxK6kMmL/edit) drafts
+
+* [GP Wave 3 paper](https://docs.google.com/document/d/1PYRAwAUeJTvjnWewFEEXoHceq1O7O4TN4Ahux30o1_I/edit#)
+
+* [Wave 4 questionnaire](https://docs.google.com/document/d/1z0mJa2ulyxfadBiG_-yaqKoKzxxqgeLOt1Cot5ci9T4/edit) - 
+
+
 **05.05.2022**
 * GP Wave 4 [questionnaire](https://docs.google.com/document/d/1z0mJa2ulyxfadBiG_-yaqKoKzxxqgeLOt1Cot5ci9T4/edit#)
     * [Thoughts around RQs](https://docs.google.com/document/d/1xvx_mTS7_-dtfbumqXBmowZcKdFi96Vj1pfFyucshr4/edit#) 
