@@ -1,3 +1,14 @@
+**05.16.2022**
+
+* DRC research design meeting
+    * Follow up Qs re: DSA
+
+* Wave 4 interviews
+    * Protocol 
+    * [Scheduling] spreadsheet(https://www.dropbox.com/home/GigPlatRevisit/Recruitment/Wave4-2022)
+
+* 
+
 **05.09.2022**
 
 * Meeting with Vince + Will on Wed. 
