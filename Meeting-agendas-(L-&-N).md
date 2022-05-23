@@ -1,3 +1,22 @@
+**05.23.2022**
+
+* DRC research 
+    * [survey](https://docs.google.com/document/d/18Ks_JIPmTtWu0BZvti_Oo-U4fBr1_x_H/edit#) 
+    * [schema](https://docs.google.com/spreadsheets/d/1YMi6j3LNaROemcElLMnktoj536uTMrU6/edit#gid=1391054789)
+    * meeting next week (week of the 30th)
+
+* Wave 4 interviews -> for this afternoon
+   * organizing system
+   * gift card issues 
+   * email bump 
+
+* Capstone presentation 
+
+* Wave 3 paper 
+
+* Next meeting -> summer plans
+
+
 **05.16.2022**
 
 * DRC research design meeting
