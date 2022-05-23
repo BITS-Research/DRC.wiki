@@ -12,7 +12,7 @@
 
 * Capstone presentation 
 
-* Wave 3 paper 
+* [Wave 3 paper](https://docs.google.com/document/d/1PYRAwAUeJTvjnWewFEEXoHceq1O7O4TN4Ahux30o1_I/edit#) 
 
 * Next meeting -> summer plans
 
