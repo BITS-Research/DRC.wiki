@@ -1,3 +1,13 @@
+**05.30.2022**
+
+* DRC
+    * LS's [memo](https://docs.google.com/document/d/1KTwyVdLuvIkUpkujFIJJ5aEahAIMKt4MHtBgdHxtWM4/edit) re: survey Qs and recruitment
+    * [survey](https://docs.google.com/document/d/18Ks_JIPmTtWu0BZvti_Oo-U4fBr1_x_H/edit#) - sending revisions (a cleaner copy) to Vince
+
+* 
+
+* summer plans 
+
 **05.23.2022**
 
 * DRC research 
