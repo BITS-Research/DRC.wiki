@@ -1,10 +1,28 @@
+**06.22.2022**
+
+- DRC - DSA, enumerator training
+
+- [Transcript publishing](https://github.com/BITS-Research/GigPlatRevisit/wiki/Data-publishing) and [data paper](https://docs.google.com/document/d/1UUp8ENBLTC_Gk3PRw73EkanMCZilvZF2/edit)
+
+- Wave 
+
+CFP
+- https://blogs.ed.ac.uk/reimagining/ - Abstract by July 8th 
+- https://platformlabor.net/announcements/workshop-platform-ambivalence - August 22
+- https://platformlabor.net/announcements/workshop-cfp-work-in-the-postcovid-era-the-end-of-platform-labor-as-we-know-it - Sept 1st
+
+
+- Continuing Wave 4 interviews
+
+
+- website?
+
+
 **05.30.2022**
 
 * DRC
     * LS's [memo](https://docs.google.com/document/d/1KTwyVdLuvIkUpkujFIJJ5aEahAIMKt4MHtBgdHxtWM4/edit) re: survey Qs and recruitment
     * [survey](https://docs.google.com/document/d/18Ks_JIPmTtWu0BZvti_Oo-U4fBr1_x_H/edit#) - sending revisions (a cleaner copy) to Vince
-
-* 
 
 * summer plans 
 
