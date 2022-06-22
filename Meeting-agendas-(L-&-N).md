@@ -1,6 +1,6 @@
 **06.22.2022**
 
-- DRC - DSA, enumerator training
+- DRC -> DSA, enumerator training, [sampling](https://docs.google.com/document/d/1bamWdFUbDk5424l0vonBm_OUc6FH58-_tNgDK44AcRM/edit#heading=h.2ib42626fvgx)
 
 - [Transcript publishing](https://github.com/BITS-Research/GigPlatRevisit/wiki/Data-publishing) and [data paper](https://docs.google.com/document/d/1UUp8ENBLTC_Gk3PRw73EkanMCZilvZF2/edit)
 
