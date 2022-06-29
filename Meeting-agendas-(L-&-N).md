@@ -1,7 +1,7 @@
 06.2x.2022
 
 - [Wave 3 precarity paper](https://docs.google.com/document/d/1jAVca7ZHjpsXMuVN1S9KbKRXFNriOhWaHHRUrP3109o/edit#)
-    - Q: how to not explain everything at once. workers' transactional attitude and (mis)classification debates based on who has control over what apsects of the arrangement  
+    - Q: how to not explain everything at once 
 
 - GP [lit review categories](https://docs.google.com/document/d/1eOlfiup8I4qltJbz19YEbTAjLlXkqDXS668HqdBEZXU/edit)
 
@@ -9,7 +9,9 @@
 
 - DRC: DSA next steps, next meeting, protocols (next week)
 
-- 
+- Wave 4 transcripts to OtterAI
+
+- LS out of town during last week of July 
 
 **06.22.2022**
 
