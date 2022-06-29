@@ -1,3 +1,16 @@
+06.2x.2022
+
+- [Wave 3 precarity paper](https://docs.google.com/document/d/1jAVca7ZHjpsXMuVN1S9KbKRXFNriOhWaHHRUrP3109o/edit#)
+    - Q: how to not explain everything at once. workers' transactional attitude and (mis)classification debates based on who has control over what apsects of the arrangement  
+
+- GP [lit review categories](https://docs.google.com/document/d/1eOlfiup8I4qltJbz19YEbTAjLlXkqDXS668HqdBEZXU/edit)
+
+- Data paper and transcript publishing
+
+- DRC: DSA next steps, next meeting, protocols (next week)
+
+- 
+
 **06.22.2022**
 
 - DRC -> DSA, enumerator training, [sampling](https://docs.google.com/document/d/1bamWdFUbDk5424l0vonBm_OUc6FH58-_tNgDK44AcRM/edit#heading=h.2ib42626fvgx)
