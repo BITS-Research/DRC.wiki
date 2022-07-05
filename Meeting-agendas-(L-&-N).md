@@ -1,8 +1,8 @@
 07.05.2022
 
-- 
+- Wave 3 paper 
 
-- 
+- [Lit review](https://docs.google.com/document/d/1eOlfiup8I4qltJbz19YEbTAjLlXkqDXS668HqdBEZXU/edit)
 
 - Transcript cleaning update
 
