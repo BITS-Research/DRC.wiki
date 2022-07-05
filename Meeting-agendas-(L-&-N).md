@@ -1,4 +1,14 @@
-06.2x.2022
+07.05.2022
+
+- 
+
+- 
+
+- Transcript cleaning update
+
+- [missing Wave 4 interviews](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=248358522)
+
+06.29.2022
 
 - [Wave 3 precarity paper](https://docs.google.com/document/d/1jAVca7ZHjpsXMuVN1S9KbKRXFNriOhWaHHRUrP3109o/edit#)
     - Q: how to not explain everything at once 
