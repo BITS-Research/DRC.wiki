@@ -1,4 +1,4 @@
-07.05.2022
+07.05.2022 --> 07.07.2022
 
 - Wave 3 paper 
 
@@ -7,6 +7,9 @@
 - Transcript cleaning update
 
 - [missing Wave 4 interviews](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=248358522)
+
+- DRC --> survey timeline hinges on DSA - set task for next week, incl. email to 1) schedule meeting with Patrice 2) survey compensation
+
 
 06.29.2022
 
