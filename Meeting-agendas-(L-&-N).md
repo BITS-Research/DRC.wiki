@@ -1,6 +1,6 @@
 07.05.2022 --> 07.07.2022
 
-- Wave 3 paper 
+- Wave 3 paper - working background skeleton [here](https://docs.google.com/document/d/1UCdU942a5cOMpoznQ9uJhuzAKC2eLO9VpKBaEINxj8Q/edit)
 
 - [Lit review](https://docs.google.com/document/d/1eOlfiup8I4qltJbz19YEbTAjLlXkqDXS668HqdBEZXU/edit)
 
