@@ -1,3 +1,14 @@
+07.14.2022
+
+- Deadlines for [workplan](https://docs.google.com/document/d/1RJqLfKCeoEWLDpqXCMelqE_t2VHU4o8MBWTfBrQQF-E/edit) [+ project tracking / where workplan should live]
+
+- Wave 3 paper 
+
+- DRC - Zotero (crossover with GP, but maybe better long-term) 
+   - TNC Today [project](https://www.sfcta.org/projects/tncs-today) and [map](http://tncstoday.sfcta.org/)
+   - data collection Q re: using an API --> in two San Fran. studies 1) "[Profiling TNC companies / big data](https://journals-sagepub-com.offcampus.lib.washington.edu/doi/10.1177/0361198118798459)" and 2) a [comparison of transit ridership](https://link.springer.com/article/10.1007/s11116-021-10178-4)
+
+
 07.05.2022 --> 07.07.2022
 
 - Wave 3 paper - working background skeleton [here](https://docs.google.com/document/d/1UCdU942a5cOMpoznQ9uJhuzAKC2eLO9VpKBaEINxj8Q/edit)
