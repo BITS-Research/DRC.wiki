@@ -1,9 +1,15 @@
+07.20.2022
+
+- "Policy legibility" [outline](https://docs.google.com/document/d/18whfu12pdLG5O-RUpKq3WIKrx7hhHOVA87X1zoC19uI/edit)
+- Transcript cleaning update
+- 
+
+
+
 07.14.2022
 
 - Deadlines for [workplan](https://docs.google.com/document/d/1RJqLfKCeoEWLDpqXCMelqE_t2VHU4o8MBWTfBrQQF-E/edit) [+ project tracking / where workplan should live]
-
 - Wave 3 paper 
-
 - DRC - Zotero (crossover with GP, but maybe better long-term) 
    - TNC Today [project](https://www.sfcta.org/projects/tncs-today) and [map](http://tncstoday.sfcta.org/)
    - data collection Q re: using an API --> in two San Fran. studies 1) "[Profiling TNC companies / big data](https://journals-sagepub-com.offcampus.lib.washington.edu/doi/10.1177/0361198118798459)" and 2) a [comparison of transit ridership](https://link.springer.com/article/10.1007/s11116-021-10178-4)
@@ -12,13 +18,9 @@
 07.05.2022 --> 07.07.2022
 
 - Wave 3 paper - working background skeleton [here](https://docs.google.com/document/d/1UCdU942a5cOMpoznQ9uJhuzAKC2eLO9VpKBaEINxj8Q/edit)
-
 - [Lit review](https://docs.google.com/document/d/1eOlfiup8I4qltJbz19YEbTAjLlXkqDXS668HqdBEZXU/edit)
-
 - Transcript cleaning update
-
 - [missing Wave 4 interviews](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=248358522)
-
 - DRC --> survey timeline hinges on DSA - set task for next week, incl. email to 1) schedule meeting with Patrice 2) survey compensation
 
 
@@ -26,33 +28,24 @@
 
 - [Wave 3 precarity paper](https://docs.google.com/document/d/1jAVca7ZHjpsXMuVN1S9KbKRXFNriOhWaHHRUrP3109o/edit#)
     - Q: how to not explain everything at once 
-
 - GP [lit review categories](https://docs.google.com/document/d/1eOlfiup8I4qltJbz19YEbTAjLlXkqDXS668HqdBEZXU/edit)
-
 - Data paper and transcript publishing
-
 - DRC: DSA next steps, next meeting, protocols (next week)
-
 - Wave 4 transcripts to OtterAI
-
 - LS out of town during last week of July 
+
 
 **06.22.2022**
 
 - DRC -> DSA, enumerator training, [sampling](https://docs.google.com/document/d/1bamWdFUbDk5424l0vonBm_OUc6FH58-_tNgDK44AcRM/edit#heading=h.2ib42626fvgx)
-
 - [Transcript publishing](https://github.com/BITS-Research/GigPlatRevisit/wiki/Data-publishing) and [data paper](https://docs.google.com/document/d/1UUp8ENBLTC_Gk3PRw73EkanMCZilvZF2/edit)
-
-- Wave 
 
 CFP
 - https://blogs.ed.ac.uk/reimagining/ - Abstract by July 8th 
 - https://platformlabor.net/announcements/workshop-platform-ambivalence - August 22
 - https://platformlabor.net/announcements/workshop-cfp-work-in-the-postcovid-era-the-end-of-platform-labor-as-we-know-it - Sept 1st
 
-
 - Continuing Wave 4 interviews
-
 
 - website?
 
