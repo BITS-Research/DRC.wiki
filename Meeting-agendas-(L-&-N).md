@@ -1,7 +1,8 @@
 07.20.2022
 
 - "Policy legibility" [outline](https://docs.google.com/document/d/18whfu12pdLG5O-RUpKq3WIKrx7hhHOVA87X1zoC19uI/edit)
-- Transcript cleaning [update](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=0) + PII Q
+- Transcript cleaning [update](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=0) 
+    - PII Q - [p. 15](https://www.dropbox.com/home/GigPlatRevisit/interviews/CleanedAndChecked?preview=42_0709-Wave3-CleanedTranscript%281%29.docx)
 - 
 
 
