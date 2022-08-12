@@ -1,8 +1,10 @@
 08.12.2022
 - Wave 3 paper [draft](https://docs.google.com/document/d/1x--HPQmnsNDkdtSSD1r-TIecOOpeNo-LunwySpDhhtE/edit#) 
     - & plan: ~ 3 day focus / section, weekly or 2x weekly check-in
+    - for 08.16: build out findings outline (LS); intro pghs for introduction and findings sections (NW); ballpark length for each section (NW) 
 - Transcript cleaning [update](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=0)
-- DSA 
+- DSA
+    - LS will check-in with vince on monday 
 
 08.04.2022
 
