@@ -1,3 +1,13 @@
+08.16.2022
+- Finalizing [DSA](https://www.dropbox.com/s/x9nrww50bo0kt38/Reciprocal_DSA-DRC-UW.pdf?dl=0) + formatting issue
+    - Create a PDF of [Attachment 1](https://docs.google.com/document/d/1bc2ib8cXN3JU0jpfUwBgDBSZrKVjjQ0u7conOsE5vt0/edit) instead of using original form? 
+- [Wave 3 paper](https://docs.google.com/document/d/1x--HPQmnsNDkdtSSD1r-TIecOOpeNo-LunwySpDhhtE/edit#) 
+    - discussion section (balance of reiterating findings, explaining implication, and indicating future work)
+    - condensing policy sentiment: minimal impact of ordinances causes workers to doubt role of OLS/institutions -- when workers don't feel they stand to benefit, they doubt the potential of policy 
+- Transcript cleaning 
+- Meet Wed for RS 
+
+
 08.12.2022
 - Wave 3 paper [draft](https://docs.google.com/document/d/1x--HPQmnsNDkdtSSD1r-TIecOOpeNo-LunwySpDhhtE/edit#) 
     - & plan: ~ 3 day focus / section, weekly or 2x weekly check-in
@@ -7,7 +17,6 @@
     - LS will check-in with vince on monday 
 
 08.04.2022
-
 - [Expanding](https://docs.google.com/document/d/1x--HPQmnsNDkdtSSD1r-TIecOOpeNo-LunwySpDhhtE/edit#) outline - 
 - Transcript cleaning [update](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=0) 
     - 21/52 remaining for final pass 
