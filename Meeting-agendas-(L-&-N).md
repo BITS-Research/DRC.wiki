@@ -1,3 +1,13 @@
+08.19.2022
+- Check-ins: DSA, transcript cleaning
+- [Year plan](https://docs.google.com/document/d/1MxMctYxx1rVObsU9spmFIVIIzVsT1y7GykpL6KrFhfI/edit#heading=h.v5aw04who5d3) - (very frontloaded and needs Sloan + LB22 filled in)
+- Sloan CFP - briefly mentioned on Wed. as goal for this meeting
+- DRC/Clinic capstone
+- Wave 3 paper
+- Access to existing project repos - or making new ones (Sloan, LB22)
+- PhD Qs
+
+
 08.16.2022
 - Finalizing [DSA](https://www.dropbox.com/s/x9nrww50bo0kt38/Reciprocal_DSA-DRC-UW.pdf?dl=0) + formatting issue
     - Create a PDF of [Attachment 1](https://docs.google.com/document/d/1bc2ib8cXN3JU0jpfUwBgDBSZrKVjjQ0u7conOsE5vt0/edit) instead of using original form? 
