@@ -1,3 +1,8 @@
+08.23.2022 (PESD)
+- DSA update
+- Talk through CI and Context Collapse papers (esp. how they structure the case study)
+- [HR Case Study](https://docs.google.com/document/d/1UIfYklEBF_mH1YCLDIRFAdjoiPC1Zj95ib3Qj7h-gNE/edit#) - [brief memo](https://docs.google.com/document/d/1gzsBsTpVpbo8XuG6HYf6nWXiWeH7rW_0u4lZRaWyxlo/edit) on reworking findings section
+
 08.19.2022
 - Check-ins: DSA, transcript cleaning
 - [Year plan](https://docs.google.com/document/d/1MxMctYxx1rVObsU9spmFIVIIzVsT1y7GykpL6KrFhfI/edit#heading=h.v5aw04who5d3) - (very frontloaded and needs Sloan + LB22 filled in)
