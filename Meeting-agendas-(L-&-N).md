@@ -1,3 +1,10 @@
+09.02.2022
+- Quick DSA point (respond to Vince re: file sharing)
+- Soft search
+- PESD: HR Case Study - [reworking findings section to define roles](https://docs.google.com/document/d/1HP9AaV5zvmY6VG944Eg_zrAjhgmq6vESZEOm5Bs8s5M/edit#) - original copy of Case Study is [here](https://docs.google.com/document/d/1UIfYklEBF_mH1YCLDIRFAdjoiPC1Zj95ib3Qj7h-gNE/edit#heading=h.b8wd0vtx88wq)
+- >
+- PhD application Qs (~10 min)
+
 08.23.2022 (PESD)
 - DSA update
 - Talk through CI and Context Collapse papers (esp. how they structure the case study)
