@@ -1,8 +1,16 @@
+09.06.2022
+- PESD: HR Case Study - goal: which ideas/threads are we focusing on
+    - [reworking findings section to define roles](https://docs.google.com/document/d/1HP9AaV5zvmY6VG944Eg_zrAjhgmq6vESZEOm5Bs8s5M/edit#) 
+    - original copy of Case Study is [here](https://docs.google.com/document/d/1UIfYklEBF_mH1YCLDIRFAdjoiPC1Zj95ib3Qj7h-gNE/edit#heading=h.b8wd0vtx88wq)
+- [Wave 3 paper](https://docs.google.com/document/d/1x--HPQmnsNDkdtSSD1r-TIecOOpeNo-LunwySpDhhtE/edit#) - findings section
+- Soft search?
+- special issue in New Technology, Work, and Employment - [here](https://onlinelibrary.wiley.com/pb-assets/assets/1468005X/NTWE_SI_CFP_WORK,%20EMPLOYMENT%20AND%20RESISTANCE%20IN%20TRANSPORTATION%20PLATFORMS-1659099646003.pdf)
+
+
 09.02.2022
 - Quick DSA point (respond to Vince re: file sharing)
 - Soft search
 - PESD: HR Case Study - [reworking findings section to define roles](https://docs.google.com/document/d/1HP9AaV5zvmY6VG944Eg_zrAjhgmq6vESZEOm5Bs8s5M/edit#) - original copy of Case Study is [here](https://docs.google.com/document/d/1UIfYklEBF_mH1YCLDIRFAdjoiPC1Zj95ib3Qj7h-gNE/edit#heading=h.b8wd0vtx88wq)
-- >
 - PhD application Qs (~10 min)
 
 08.23.2022 (PESD)
