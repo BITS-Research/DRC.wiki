@@ -1,3 +1,14 @@
+09.12.2022
+- https://collectiveorganizingcscw22.wordpress.com/ 
+- [Clinic website](https://docs.google.com/document/d/12hn3geDYmthT3w8se355zh99kEq4PVWG2C2dXZhM6TM/edit) doc to fill in content - LS: can fill out "About" this week, to vote on mission statement on Friday 
+- Check-in:
+   - PESD case study
+   - Transcript cleaning
+   - Wave 3 paper
+   - Soft search [LS check w EMB?]
+- DRC email bump?
+- if time (can push to Friday): Fall quarter; PhD Q 
+
 09.06.2022
 - PESD: HR Case Study - goal: which ideas/threads are we focusing on
     - [reworking findings section to define roles](https://docs.google.com/document/d/1HP9AaV5zvmY6VG944Eg_zrAjhgmq6vESZEOm5Bs8s5M/edit#) 
