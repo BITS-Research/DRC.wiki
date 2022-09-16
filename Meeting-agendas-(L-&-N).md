@@ -1,3 +1,15 @@
+09.16.2022
+- [Wave 3 paper](https://docs.google.com/document/d/1x--HPQmnsNDkdtSSD1r-TIecOOpeNo-LunwySpDhhtE/edit#)
+- DRC data (see email from Vince)
+- Check-in:
+   - PESD roadmap
+   - Transcript cleaning
+   - [Clinic website](https://docs.google.com/document/d/12hn3geDYmthT3w8se355zh99kEq4PVWG2C2dXZhM6TM/edit)
+   - Soft search Q
+
+Bump to Monday: CSCW workshop, ...
+
+
 09.12.2022
 - https://collectiveorganizingcscw22.wordpress.com/ 
 - [Clinic website](https://docs.google.com/document/d/12hn3geDYmthT3w8se355zh99kEq4PVWG2C2dXZhM6TM/edit) doc to fill in content - LS: can fill out "About" this week, to vote on mission statement on Friday 
