@@ -1,3 +1,13 @@
+09.19.2022
+- Wave 3 paper [draft](https://docs.google.com/document/d/1x--HPQmnsNDkdtSSD1r-TIecOOpeNo-LunwySpDhhtE/edit#) + [open Qs](https://docs.google.com/document/d/1xU28JlF5bXV32FnX7rj4pCfkNUULzbXvOU_xMlszX_c/edit)
+- Check-in:
+   - PESD roadmap
+   - Transcript cleaning
+   - [Clinic website](https://docs.google.com/document/d/12hn3geDYmthT3w8se355zh99kEq4PVWG2C2dXZhM6TM/edit)
+   - Soft search 
+- CSCW workshop
+- For Friday: Prelim Qs for DRC data, PhD application Qs
+
 09.16.2022
 - [Wave 3 paper](https://docs.google.com/document/d/1x--HPQmnsNDkdtSSD1r-TIecOOpeNo-LunwySpDhhtE/edit#)
 - DRC data (see email from Vince)
