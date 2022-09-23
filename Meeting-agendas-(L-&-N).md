@@ -1,3 +1,10 @@
+09.23.2022
+- DRC data memo (next steps = OSF template)
+- Wave 3 Paper
+- Quarter goals / project management - [year plan for reference](https://docs.google.com/document/d/1MxMctYxx1rVObsU9spmFIVIIzVsT1y7GykpL6KrFhfI/edit#heading=h.v5aw04who5d3)
+- CSCW workshops
+
+
 09.19.2022
 - Wave 3 paper [draft](https://docs.google.com/document/d/1x--HPQmnsNDkdtSSD1r-TIecOOpeNo-LunwySpDhhtE/edit#) + [open Qs](https://docs.google.com/document/d/1xU28JlF5bXV32FnX7rj4pCfkNUULzbXvOU_xMlszX_c/edit) -- set week plan
 - Check-in:
