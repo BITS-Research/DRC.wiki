@@ -1,3 +1,9 @@
+09.30.2022
+
+- DRC data analysis - see memo and outcomes [here](https://github.com/BITS-Research/DRC/issues/14)
+- PESD - without getting lost in admin, we should make a timeline for the items listed [here](https://docs.google.com/document/d/1MxMctYxx1rVObsU9spmFIVIIzVsT1y7GykpL6KrFhfI/edit#heading=h.v5aw04who5d3) 
+- 
+
 09.23.2022
 - DRC data memo (next steps = OSF template)
 - Wave 3 Paper
@@ -53,6 +59,8 @@ Bump to Monday: CSCW workshop, ...
 - PESD: HR Case Study - [reworking findings section to define roles](https://docs.google.com/document/d/1HP9AaV5zvmY6VG944Eg_zrAjhgmq6vESZEOm5Bs8s5M/edit#) - original copy of Case Study is [here](https://docs.google.com/document/d/1UIfYklEBF_mH1YCLDIRFAdjoiPC1Zj95ib3Qj7h-gNE/edit#heading=h.b8wd0vtx88wq)
 - PhD application Qs (~10 min)
 
+<details><summary>[August 2022]</summary>
+
 08.23.2022 (PESD)
 - DSA update
 - Talk through CI and Context Collapse papers (esp. how they structure the case study)
@@ -94,15 +102,15 @@ Bump to Monday: CSCW workshop, ...
 - Data publishing: [README](https://docs.google.com/document/d/13bWBhhwsoeQqGhuq_6FIaJF7gnWcK3X6CaDZehY-GM0/edit) draft
     - "Data & File Overview" Q
 
+</details>
+
+<details><summary>[July 2022]</summary>
 
 07.20.2022
 
 - "Policy legibility" [outline](https://docs.google.com/document/d/18whfu12pdLG5O-RUpKq3WIKrx7hhHOVA87X1zoC19uI/edit)
 - Transcript cleaning [update](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=0) 
     - PII Q - [p. 15](https://www.dropbox.com/home/GigPlatRevisit/interviews/CleanedAndChecked?preview=42_0709-Wave3-CleanedTranscript%281%29.docx)
-- 
-
-
 
 07.14.2022
 
@@ -121,6 +129,9 @@ Bump to Monday: CSCW workshop, ...
 - [missing Wave 4 interviews](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=248358522)
 - DRC --> survey timeline hinges on DSA - set task for next week, incl. email to 1) schedule meeting with Patrice 2) survey compensation
 
+</details>
+
+<details><summary>[June 2022]</summary>
 
 06.29.2022
 
@@ -147,6 +158,9 @@ CFP
 
 - website?
 
+</details>
+
+<details><summary>[May 2022]</summary>
 
 **05.30.2022**
 
@@ -215,6 +229,10 @@ CFP
     * Updated consent form in repo, $20 gift cards, 
     * --> Facebook recruitment
 
+</details>
+
+<details><summary>[April 2022]</summary>
+
 **04.25.2022**
 
 * DRC meeting [prep/goals](https://docs.google.com/document/d/1-bQ48hvKGs_6n2KLI_0kLYPHSAioref17LITYZ27v8o/edit)
@@ -267,6 +285,10 @@ CFP
 
 * 💸 Summer 💸 
 
+</details>
+
+<details><summary>[March 2022]</summary>
+
 **03.29.2022**
 
 * GIGPLAT
@@ -301,6 +323,10 @@ CFP
 
 - precarity paper 
 
+</details>
+
+<details><summary>[February 2022]</summary>
+
 
 **02.22.2022**
 
@@ -332,6 +358,10 @@ CFP
 
 🤭 - JCMC (Mar 1), peer review
 
+</details>
+
+<details><summary>[January 2022]</summary>
+
 **01.31.2022**
 
 - Gigplat writing / analysis
@@ -362,6 +392,9 @@ CFP
 
 - DigCorps Q
 
+</details>
+
+<details><summary>[November-December 2021]</summary>
 
 **11.30.2021** --> **12.09.2021**
 
@@ -413,3 +446,5 @@ Plan B:
 - publication venue 
 
 - [StreetLight Data](https://www.streetlightdata.com/) // [Argyle](https://argyle.com/about)
+
+</details>
