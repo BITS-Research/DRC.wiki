@@ -2,7 +2,8 @@
 
 - PESD workshop
 - [clinic website](https://docs.google.com/document/d/12hn3geDYmthT3w8se355zh99kEq4PVWG2C2dXZhM6TM/edit) - sharing template in lab mtg. to fill in projects/people
-- 
+- Soft search - check in Monday? / check in with lab
+- GigPlat paper next steps: 1) matching beginning and end 2) throughline of legibility 3) citations, etc.
 
 09.30.2022
 
