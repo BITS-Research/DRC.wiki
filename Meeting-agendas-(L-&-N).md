@@ -1,3 +1,9 @@
+10072022
+
+- PESD workshop
+- [clinic website](https://docs.google.com/document/d/12hn3geDYmthT3w8se355zh99kEq4PVWG2C2dXZhM6TM/edit) - sharing template in lab mtg. to fill in projects/people
+- 
+
 09.30.2022
 
 - DRC data analysis - see memo and outcomes [here](https://github.com/BITS-Research/DRC/issues/14)
