@@ -1,6 +1,6 @@
 10072022
 
-- PESD workshop
+- PESD workshop - [CFP](https://docs.google.com/document/d/1jN9SWpgXYpIluL2AHd2c8NbxMhA_YXU-Gca9R0USNWg/edit)
 - [clinic website](https://docs.google.com/document/d/12hn3geDYmthT3w8se355zh99kEq4PVWG2C2dXZhM6TM/edit) - sharing template in lab mtg. to fill in projects/people
 - Soft search - check in Monday? / check in with lab
 - GigPlat paper next steps: 1) matching beginning and end 2) throughline of legibility 3) citations, etc.
