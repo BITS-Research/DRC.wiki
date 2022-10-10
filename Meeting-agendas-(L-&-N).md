@@ -1,9 +1,19 @@
-10072022
+10.10.2022
+
+- CSCW [position paper](https://docs.google.com/document/d/1TgWCJYOkXSIs9IHQyxOv0_f1H8BToqybYsEZpas5ptc/edit)
+- DRC survey analysis with Eva
+- soft search sample dataset: [here](https://docs.google.com/spreadsheets/d/1bmdaHi6UAsKw2fKTDmBixC0WRqkVd_iwBmoydQVrJ60/edit#gid=942098266)
+- with time left: PESD; NEON repos in soft search; GigPlat paper
+
+10.07.2022
 
 - PESD workshop - [CFP](https://docs.google.com/document/d/1jN9SWpgXYpIluL2AHd2c8NbxMhA_YXU-Gca9R0USNWg/edit)
 - [clinic website](https://docs.google.com/document/d/12hn3geDYmthT3w8se355zh99kEq4PVWG2C2dXZhM6TM/edit) - sharing template in lab mtg. to fill in projects/people
 - Soft search - check in Monday? / check in with lab
 - GigPlat paper next steps: 1) matching beginning and end 2) throughline of legibility 3) citations, etc.
+
+<details><summary>[September 2022]</summary>
+
 
 09.30.2022
 
@@ -65,6 +75,8 @@ Bump to Monday: CSCW workshop, ...
 - Soft search
 - PESD: HR Case Study - [reworking findings section to define roles](https://docs.google.com/document/d/1HP9AaV5zvmY6VG944Eg_zrAjhgmq6vESZEOm5Bs8s5M/edit#) - original copy of Case Study is [here](https://docs.google.com/document/d/1UIfYklEBF_mH1YCLDIRFAdjoiPC1Zj95ib3Qj7h-gNE/edit#heading=h.b8wd0vtx88wq)
 - PhD application Qs (~10 min)
+
+</details>
 
 <details><summary>[August 2022]</summary>
 
