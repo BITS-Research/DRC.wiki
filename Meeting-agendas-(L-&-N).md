@@ -1,3 +1,13 @@
+10.17.2022
+
+- Undergrad rch opportunities 
+    - Posting capstone project to job board (Q: re $$); NW students
+- DRC survey analysis: [OSF pre-reg](https://docs.google.com/document/d/16b5xpRgpdtRaLRq32_1VvWQ_ufTxT7hHCdB7Skb8N38/edit#) 
+- PESD workshop (?)
+- GP paper
+- Pay Up council mtg 
+
+
 10.10.2022
 
 - CSCW [position paper](https://docs.google.com/document/d/1TgWCJYOkXSIs9IHQyxOv0_f1H8BToqybYsEZpas5ptc/edit)
