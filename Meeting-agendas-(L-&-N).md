@@ -1,5 +1,13 @@
 10.17.2022
 
+- Intake for undergrads - incl. hiring timeline and start date, compensation
+- GigPlat - awareness in pay 
+- Soft search repo access 
+- Local Interests book ->
+
+
+10.14.2022
+
 - Undergrad rch opportunities 
     - Posting capstone project to job board (Q: re $$); NW students
 - DRC survey analysis: [OSF pre-reg](https://docs.google.com/document/d/16b5xpRgpdtRaLRq32_1VvWQ_ufTxT7hHCdB7Skb8N38/edit#) 
