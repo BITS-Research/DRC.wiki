@@ -1,3 +1,6 @@
+[[10.24.2022]]
+
+
 10.17.2022
 
 - Intake for undergrads - incl. hiring timeline and start date, compensation
