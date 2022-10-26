@@ -1,16 +1,14 @@
 **Survey**
 
 - [Survey second draft](https://docs.google.com/document/d/1ng0DpjWXqTyvdRSYM9w2JnCZcGhy8NBa/edit#heading=h.gjdgxs) with DU revisions - 06-01
-    - [Survey](https://docs.google.com/document/d/18Ks_JIPmTtWu0BZvti_Oo-U4fBr1_x_H/edit#) first draft - 04-26
-
-- 
+    - [Survey](https://docs.google.com/document/d/18Ks_JIPmTtWu0BZvti_Oo-U4fBr1_x_H/edit#) first draft - 2022.04.26
 
 - Survey plan [memo](https://docs.google.com/document/d/1KTwyVdLuvIkUpkujFIJJ5aEahAIMKt4MHtBgdHxtWM4/edit#) 
 
 
 **Focus group**
 
-- [Focus group](https://docs.google.com/document/d/1RZEV36tBcPgegyW0dmCsdQGSAxK6kMmL/edit) questionnaire + LS memo
+- [Focus group](https://docs.google.com/document/d/1RZEV36tBcPgegyW0dmCsdQGSAxK6kMmL/edit) sample questionnaire + LS memo - 2022.04.27
 
 --
 
