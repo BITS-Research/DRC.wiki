@@ -8,6 +8,7 @@
 
 **Focus group**
 
+- [Tentative plan + sample Qs](https://docs.google.com/document/d/1N7ocB80YzSg44VJ0RJZ9hJ3laexWLONy/edit#) - to share in 10-2022 update
 - [Focus group](https://docs.google.com/document/d/1RZEV36tBcPgegyW0dmCsdQGSAxK6kMmL/edit) sample questionnaire + LS memo - 2022.04.27
 
 --
