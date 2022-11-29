@@ -1,1 +1,1 @@
-- Exploratory prompts [here](https://docs.google.com/document/d/1lEUiRvaDGYl4bcE3zX_YL8WMJEg6cWV3JksB2lw9Bbs/edit)
+- Prompts for exploratory analysis [here](https://docs.google.com/document/d/1lEUiRvaDGYl4bcE3zX_YL8WMJEg6cWV3JksB2lw9Bbs/edit)
