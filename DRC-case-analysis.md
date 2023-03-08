@@ -1,0 +1,3 @@
+- Prompts for analysis [here](https://docs.google.com/document/d/1BtYXyi8veDDFzS_ca0-nHS95DTmyzDoRlHwZASClwXs/edit#heading=h.rvwzhhv6j9t) - variable groupings, hypotheses, plot sketches
+
+- Notes from meeting with DRC (internal only) - https://docs.google.com/document/d/1hwTLo0oC34Hlk-f07-3d9RbObW9sx7uNyVR7ApOmIAQ/edit
