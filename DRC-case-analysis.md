@@ -5,3 +5,5 @@
 - Data dictionary and timeline - https://docs.google.com/document/d/1Gjl9WK0cTrk9-BR5_Jc3gbKzZm4xnrsNXe35HZTodOM/edit#
 
 - [Dropbox](https://www.dropbox.com/home/DRC/TrackerDatasets) with datasets
+
+- [Meeting notes](https://docs.google.com/document/d/14bIYXbI1ob35OaXngLVuVa0LNOwhEoGw6wwFqwDZQuU/edit) from 04.17 - EMB, NW, LS
